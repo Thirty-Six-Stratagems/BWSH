@@ -42,4 +42,3 @@ python main_coco.py     # MS COCO
 
 Each script evaluates both image-to-text and text-to-image retrieval. By default, it runs all nine combinations of missing rates (0.5, 0.7, 0.9) and hash lengths (16, 32, 64 bits). For a single run, set e.g. `missing_rates = [0.5]` and `output_dims = [32]` at the top of the script.
 
-The best mean average precision (mAP) for each direction is written to `best_map.csv` in the run's `save_dir`.
