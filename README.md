@@ -1,4 +1,4 @@
-# BWSH
+# Bit-Wise Stable Hashing with Calibrated Completion for Incomplete Cross-Modal Retrieval
 
 ![BWSH Figure 1](./Fig1.png)
 
