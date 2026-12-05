@@ -2,8 +2,6 @@
 
 ![BWSH Figure 1](./Fig1.png)
 
-PyTorch implementation of *Bit-Wise Stable Hashing with Calibrated Completion for Incomplete Cross-Modal Retrieval*. [Paper (OpenReview)](https://openreview.net/forum?id=HxVq67CX7a)
-
 ## Environment
 
 The paper uses Python 3.8.19, PyTorch 2.0.1, and CUDA 11.7. With CUDA-enabled PyTorch and a matching torchvision installed, install the remaining packages:
